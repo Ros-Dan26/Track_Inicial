@@ -1,0 +1,7 @@
+[
+    {"categoria": "A", "valor": 10},
+    {"categoria": "B", "valor": 20},
+    {"categoria": "A", "valor": 2},
+    {"categoria": "C", "valor": 8},
+    {"categoria": "A", "valor": 4}
+]

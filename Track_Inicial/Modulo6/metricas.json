@@ -1,0 +1,10 @@
+{
+    "total_registros": 4,
+    "suma_total": 43.0,
+    "promedio": 10.75,
+    "por_categoria": {
+        "A": 15.0,
+        "B": 20.0,
+        "C": 8.0
+    }
+}
